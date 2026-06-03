@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p-headphones",
+    "name": "Aurora Wireless Headphones",
+    "category": "Audio",
+    "price": 199.99,
+    "emoji": "🎧",
+    "gradient": "linear-gradient(135deg,#6d5efc,#46b1ff)",
+    "rating": 4.8,
+    "description": "Active noise cancelling over-ear headphones with 40h battery life and plush memory-foam cushions.",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p-watch",
+    "name": "Pulse Smart Watch",
+    "category": "Wearables",
+    "price": 149,
+    "emoji": "⌚",
+    "gradient": "linear-gradient(135deg,#ff7eb3,#ff758c)",
+    "rating": 4.6,
+    "description": "Track heart rate, sleep and workouts on a vivid always-on AMOLED display.",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p-laptop",
+    "name": "Nimbus Ultrabook 14\"",
+    "category": "Computing",
+    "price": 1099,
+    "emoji": "💻",
+    "gradient": "linear-gradient(135deg,#43e97b,#38f9d7)",
+    "rating": 4.9,
+    "description": "Featherweight aluminium laptop with a 14-inch 2.8K screen and all-day battery.",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p-speaker",
+    "name": "Boom Portable Speaker",
+    "category": "Audio",
+    "price": 79.5,
+    "emoji": "🔊",
+    "gradient": "linear-gradient(135deg,#fa709a,#fee140)",
+    "rating": 4.4,
+    "description": "Waterproof Bluetooth speaker with deep bass and 24h of music on a single charge.",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p-phone",
+    "name": "Zen Phone X",
+    "category": "Computing",
+    "price": 899,
+    "emoji": "📱",
+    "gradient": "linear-gradient(135deg,#30cfd0,#330867)",
+    "rating": 4.7,
+    "description": "Edge-to-edge 6.5\" display, triple camera system and 5G in a slim ceramic body.",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "p-bulb",
+    "name": "Lumi Smart Bulb Pack",
+    "category": "Smart Home",
+    "price": 39.99,
+    "emoji": "💡",
+    "gradient": "linear-gradient(135deg,#f6d365,#fda085)",
+    "rating": 4.3,
+    "description": "Set of 3 colour-changing Wi-Fi bulbs controllable from your phone or voice assistant.",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p-controller",
+    "name": "Vortex Game Controller",
+    "category": "Gaming",
+    "price": 59,
+    "emoji": "🎮",
+    "gradient": "linear-gradient(135deg,#667eea,#764ba2)",
+    "rating": 4.5,
+    "description": "Low-latency wireless controller with haptic triggers and a 30h rechargeable battery.",
+    "inStock": false,
+    "featured": false
+  },
+  {
+    "id": "p-camera",
+    "name": "Snap Mirrorless Camera",
+    "category": "Accessories",
+    "price": 649,
+    "emoji": "📷",
+    "gradient": "linear-gradient(135deg,#c471f5,#fa71cd)",
+    "rating": 4.8,
+    "description": "24MP mirrorless camera with 4K video and a flip-out touchscreen for creators.",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p-keyboard",
+    "name": "Click Mechanical Keyboard",
+    "category": "Accessories",
+    "price": 89.99,
+    "emoji": "⌨️",
+    "gradient": "linear-gradient(135deg,#0ba360,#3cba92)",
+    "rating": 4.6,
+    "description": "Hot-swappable mechanical keyboard with per-key RGB and satisfying tactile switches.",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "p-drone",
+    "name": "SkyHawk Mini Drone",
+    "category": "Gaming",
+    "price": 129,
+    "emoji": "🚁",
+    "gradient": "linear-gradient(135deg,#4facfe,#00f2fe)",
+    "rating": 4.2,
+    "description": "Compact foldable drone with a stabilised HD camera and 18 minutes of flight time.",
+    "inStock": true,
+    "featured": false
+  }
+]

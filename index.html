@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voltix — Online Shop Demo</title>
+  <meta name="description" content="Voltix is a demo online electronics shop built with HTML, CSS and vanilla JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <!-- ============ Header ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">⚡</span> Voltix
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav__links" data-nav-links>
+          <li><a href="index.html" class="is-active">Home</a></li>
+          <li><a href="index.html#products">Shop</a></li>
+          <li><a href="pages/about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+        <a href="pages/cart.html" class="icon-btn cart-link" aria-label="Open cart">
+          🛒<span class="cart-badge is-empty" data-cart-badge>0</span>
+        </a>
+        <button class="icon-btn nav__toggle" data-nav-toggle aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="hero__eyebrow">⚡ New season, new tech</span>
+          <h1 class="hero__title">Gadgets that make life <span class="text-gradient">brighter</span>.</h1>
+          <p class="hero__text">
+            Welcome to Voltix — a demo online store for headphones, wearables,
+            laptops and smart-home gear. Browse, search and fill your cart.
+          </p>
+          <div class="hero__cta">
+            <a href="#products" class="btn btn--primary">Shop now →</a>
+            <a href="pages/about.html" class="btn btn--ghost">About the project</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat"><strong data-stat="count">0</strong><span>Products</span></div>
+            <div class="hero__stat"><strong>4.7★</strong><span>Avg. rating</span></div>
+            <div class="hero__stat"><strong>Free</strong><span>Shipping</span></div>
+          </div>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__blob"></div>
+          <div class="hero__emoji">🎧</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Features ============ -->
+    <section class="section container">
+      <div class="features">
+        <article class="feature">
+          <div class="feature__icon">🚚</div>
+          <h3>Fast delivery</h3>
+          <p>Free 2-day shipping on every order over $50.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">🔒</div>
+          <h3>Secure checkout</h3>
+          <p>Your data stays in your browser — this is a demo.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">↩️</div>
+          <h3>30-day returns</h3>
+          <p>Changed your mind? Send it back, no questions asked.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">💬</div>
+          <h3>24/7 support</h3>
+          <p>Our friendly team is here whenever you need us.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Products ============ -->
+    <section class="section container" id="products">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">Browse the catalogue</h2>
+          <p class="section__subtitle" data-result-count>Loading products…</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <input type="search" id="search" placeholder="Search products by name…" aria-label="Search products" />
+        </div>
+        <select class="field" id="category" aria-label="Filter by category">
+          <option value="all">All categories</option>
+        </select>
+        <select class="field" id="sort" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top rated</option>
+          <option value="name">Name (A–Z)</option>
+        </select>
+      </div>
+
+      <div class="grid" id="product-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© 2026 Voltix · Online Shop Demo project</span>
+      <span>Built with HTML · CSS · Vanilla JS · <a href="pages/about.html">About</a> · <a href="pages/admin.html">Admin</a></span>
+    </div>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

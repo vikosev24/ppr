@@ -1,0 +1,13 @@
+{
+  "name": "voltix-online-shop-demo",
+  "version": "1.0.0",
+  "description": "Online Shop Demo (project topic #3) — HTML, CSS, vanilla JS front-end with a zero-dependency Node.js backend that stores all data in JSON files.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

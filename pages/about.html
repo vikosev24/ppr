@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Voltix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/about.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand"><span class="brand__mark">⚡</span> Voltix</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav__links" data-nav-links>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#products">Shop</a></li>
+          <li><a href="about.html" class="is-active">About</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+        <a href="cart.html" class="icon-btn cart-link" aria-label="Open cart">
+          🛒<span class="cart-badge is-empty" data-cart-badge>0</span>
+        </a>
+        <button class="icon-btn nav__toggle" data-nav-toggle aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <div class="section__head">
+        <div>
+          <h1 class="section__title">About this project</h1>
+          <p class="section__subtitle">Online Shop Demo — Project topic #3</p>
+        </div>
+      </div>
+
+      <div class="panel prose">
+        <p>
+          <strong>Voltix</strong> is a demo online electronics store built for the
+          9th-grade Front-End project (Topic 3: <em>Online Shop Demo</em>). It is a
+          single-brand shop where visitors can browse a catalogue, search and filter
+          products, manage their cart and "place" a demo order.
+        </p>
+        <p>
+          A small zero-dependency <strong>Node.js</strong> server stores all data as
+          real <strong>JSON files</strong> (<code>data/products.json</code>,
+          <code>data/cart.json</code>, <code>data/settings.json</code>). The front-end
+          talks to it over a small REST API with <code>fetch</code> — so changes
+          persist on disk and the cart is wiped on checkout.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section__title" style="margin-bottom:18px">Features</h2>
+      <div class="features">
+        <article class="feature"><div class="feature__icon">➕</div><h3>Add products</h3><p>Create new catalogue items through a validated form.</p></article>
+        <article class="feature"><div class="feature__icon">✏️</div><h3>Edit & status</h3><p>Update details or mark items available / sold out.</p></article>
+        <article class="feature"><div class="feature__icon">🗑️</div><h3>Delete</h3><p>Remove products with a confirmation modal.</p></article>
+        <article class="feature"><div class="feature__icon">🔍</div><h3>Search & filter</h3><p>Find items by name, category and sort order.</p></article>
+        <article class="feature"><div class="feature__icon">🛒</div><h3>Cart & totals</h3><p>Adjust quantities and see prices calculated live.</p></article>
+        <article class="feature"><div class="feature__icon">💾</div><h3>JSON files</h3><p>All data persists in real JSON files on the server.</p></article>
+        <article class="feature"><div class="feature__icon">✅</div><h3>Form validation</h3><p>Clear error messages on invalid input.</p></article>
+        <article class="feature"><div class="feature__icon">🌙</div><h3>Dark / light mode</h3><p>Switch themes — your choice is remembered.</p></article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section__title" style="margin-bottom:18px">Technologies used</h2>
+      <ul class="tech-list">
+        <li>HTML5</li>
+        <li>CSS3 (Flexbox + Grid)</li>
+        <li>Vanilla JavaScript</li>
+        <li>Node.js backend</li>
+        <li>JSON files</li>
+        <li>REST API (fetch)</li>
+        <li>Google Fonts</li>
+      </ul>
+    </section>
+
+    <section class="section container">
+      <h2 class="section__title" style="margin-bottom:18px">The team</h2>
+      <div class="team">
+        <div class="team__card">
+          <div class="team__avatar">🧭</div>
+          <strong>Team Leader</strong>
+          <div class="team__role">Scrum Master · Docs</div>
+        </div>
+        <div class="team__card">
+          <div class="team__avatar">🏗️</div>
+          <strong>HTML Developer</strong>
+          <div class="team__role">Structure & semantics</div>
+        </div>
+        <div class="team__card">
+          <div class="team__avatar">🎨</div>
+          <strong>CSS Developer</strong>
+          <div class="team__role">Design & responsive</div>
+        </div>
+        <div class="team__card">
+          <div class="team__avatar">⚙️</div>
+          <strong>JavaScript Developer</strong>
+          <div class="team__role">Interactivity & logic</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© 2026 Voltix · Online Shop Demo project</span>
+      <span>Built with HTML · CSS · Vanilla JS · <a href="admin.html">Admin</a></span>
+    </div>
+  </footer>
+
+  <script src="../js/store.js"></script>
+</body>
+</html>
