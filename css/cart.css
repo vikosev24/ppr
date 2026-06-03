@@ -1,0 +1,101 @@
+/* ============================================================
+   cart.css — styles unique to the cart page (pages/cart.html)
+   cart items · quantity stepper · order summary
+   ============================================================ */
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 64px 1fr auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.cart-item__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+}
+
+.cart-item__name strong {
+  display: block;
+}
+
+.cart-item__name small {
+  color: var(--text-soft);
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty button {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.qty button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.qty span {
+  min-width: 26px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.summary {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+}
+
+.summary__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  color: var(--text-soft);
+}
+
+.summary__row--total {
+  border-top: 1px solid var(--border);
+  margin-top: 8px;
+  padding-top: 16px;
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 880px) {
+  .summary {
+    position: static;
+  }
+}
+
+@media (max-width: 720px) {
+  .cart-item {
+    grid-template-columns: 48px 1fr;
+    grid-template-areas:
+      "icon name"
+      "icon qty"
+      "price price";
+    row-gap: 8px;
+  }
+  .cart-item__icon { grid-area: icon; }
+  .cart-item__name { grid-area: name; }
+  .qty { grid-area: qty; }
+}

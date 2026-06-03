@@ -1,0 +1,145 @@
+/* ============================================================
+   admin.css — styles unique to the admin page (pages/admin.html)
+   admin top bar · product list rows · status pills · modal
+   ============================================================ */
+
+/* ---------- Admin top bar (distinct from the shop header) ---------- */
+.admin-bar {
+  background: color-mix(in srgb, var(--surface) 88%, var(--accent) 12%);
+  border-bottom: 2px solid var(--accent);
+}
+
+.admin-mark {
+  background: linear-gradient(135deg, #1b1d2a, #3a3f63);
+  box-shadow: 0 6px 16px rgba(27, 29, 42, 0.45);
+}
+
+.admin-tag {
+  margin-left: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- Product list rows ---------- */
+.admin-item {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  margin-bottom: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.admin-item:hover {
+  border-color: var(--accent);
+}
+
+.admin-item > * {
+  min-width: 0;
+}
+
+.admin-item__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+}
+
+.admin-item__meta strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.admin-item__meta small {
+  color: var(--text-soft);
+}
+
+.admin-item__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* ---------- Status pills ---------- */
+.pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.pill--ok {
+  background: color-mix(in srgb, var(--ok) 16%, transparent);
+  color: var(--ok);
+}
+
+.pill--off {
+  background: color-mix(in srgb, var(--err) 16%, transparent);
+  color: var(--err);
+}
+
+/* ---------- Confirmation modal ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  place-items: center;
+  padding: 20px;
+  background: rgba(8, 9, 18, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.modal.is-open {
+  display: grid;
+  animation: fade 0.2s ease;
+}
+
+.modal__box {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 28px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: var(--shadow-lg);
+  animation: pop 0.22s ease;
+}
+
+.modal__box h3 {
+  margin-bottom: 8px;
+}
+
+.modal__box p {
+  color: var(--text-soft);
+  margin-bottom: 22px;
+}
+
+.modal__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.92) translateY(10px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}

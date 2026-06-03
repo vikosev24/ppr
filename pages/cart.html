@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart — Voltix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/cart.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand"><span class="brand__mark">⚡</span> Voltix</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav__links" data-nav-links>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#products">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+        <a href="cart.html" class="icon-btn cart-link" aria-label="Open cart">
+          🛒<span class="cart-badge is-empty" data-cart-badge>0</span>
+        </a>
+        <button class="icon-btn nav__toggle" data-nav-toggle aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section container">
+    <div class="section__head">
+      <div>
+        <h1 class="section__title">Your cart</h1>
+        <p class="section__subtitle" data-cart-subtitle>Review your items before checkout.</p>
+      </div>
+      <a href="../index.html#products" class="btn btn--ghost btn--sm">← Continue shopping</a>
+    </div>
+
+    <div class="split">
+      <!-- Order summary + checkout (left on desktop) -->
+      <aside class="panel summary">
+        <h2 style="margin-bottom:14px;font-size:1.1rem">Order summary</h2>
+        <div class="summary__row"><span>Subtotal</span><span data-subtotal>$0.00</span></div>
+        <div class="summary__row"><span>Shipping</span><span data-shipping>Free</span></div>
+        <div class="summary__row summary__row--total"><span>Total</span><span data-total>$0.00</span></div>
+
+        <form class="form" id="checkout-form" novalidate style="margin-top:22px">
+          <div class="field-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" />
+            <span class="field-error" data-error-for="name"></span>
+          </div>
+          <div class="field-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" />
+            <span class="field-error" data-error-for="email"></span>
+          </div>
+          <div class="field-group">
+            <label for="address">Shipping address</label>
+            <input type="text" id="address" name="address" placeholder="221B Baker Street" />
+            <span class="field-error" data-error-for="address"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block" data-checkout-btn>
+            Place order
+          </button>
+        </form>
+      </aside>
+
+      <!-- Items (right on desktop) -->
+      <section>
+        <div id="cart-list" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© 2026 Voltix · Online Shop Demo project</span>
+      <span>Built with HTML · CSS · Vanilla JS · <a href="admin.html">Admin</a></span>
+    </div>
+  </footer>
+
+  <script src="../js/store.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+</html>
